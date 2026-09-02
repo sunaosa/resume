@@ -234,7 +234,8 @@
     <ul>
       <li><strong>问题</strong>：面对 10 万+ 行数据表格、多个 Canvas 绘制场景等复杂数据可视化场景，页面存在渲染卡顿、主线程计算压力大等问题。</li>
       <li><strong>技术方案</strong>：针对不同场景采用虚拟滚动、WebWorker、Canvas 绘制等性能优化方案，降低 DOM 与主线程计算开销。</li>
-      <li><strong>结果</strong>：10w+ 行数据场景首屏约 500ms，改善大数据量场景下的页面交互流畅度。</li>
+      <li><strong>结果</strong>：针对 10w+ 数据表格及多 Canvas、大数据量 Canvas 绘制场景，分析渲染卡顿与主线程压力问题；通过虚拟滚动、WebWorker、Canvas
+        绘制优化等方案，降低页面渲染与计算开销，提升整体交互流畅度。</li>
     </ul>
 
     <p><strong>3. 自动化 PPT 报告生成系统</strong></p>
